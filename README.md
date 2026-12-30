@@ -10,3 +10,5 @@ Lean 4 proofs for the article *Ami visszaér az elejére* (*What Comes Back to I
 Each file names who contributed the statement and the proof. The machine proofs were written by Opus (Claude, Anthropic).
 
 Build: `lake exe cache get && lake build` (Lean 4.38.0-rc1, Mathlib v4.38.0-rc1).
+
+Copyright 2026 Gábor Molnár. Licensed under the Apache License, Version 2.0; see `LICENSE`.
