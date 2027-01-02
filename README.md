@@ -1,6 +1,6 @@
 # One difference: Lean proofs
 
-Lean 4 proofs for the articles of Gábor Molnár on one difference, two directions, one invariant. Every file here belongs to a published article and is also attached to its Zenodo record. A file used by several articles is listed at each of them.
+Lean 4 proofs for the articles of Gábor Molnár on one difference, two directions, one invariant. Every file here belongs to a published article and, unless noted otherwise, is also attached to its Zenodo record. A file used by several articles is listed at each of them.
 
 ### What Comes Back to Its Beginning (*Ami visszaér az elejére*), doi:10.5281/zenodo.25799034
 
@@ -13,11 +13,16 @@ Lean 4 proofs for the articles of Gábor Molnár on one difference, two directio
 ### Prime-free rays in every open angular sector: primes on the Molnár diagram, doi:10.5281/zenodo.25871835
 
 - `PrimmentesSugar`: the algebraic core of prime-freeness of the Wythoff rows singled out by congruences (`wythoff_primmentes`)
+- `WythoffSuruseg`: the exact natural density δ_M of the prime-free primitive rows (`tetel_2b`, `tetel_2b_arany`) and φ(M)·δ_M for the family with unit multipliers (`tetel_2c`, `tetel_2c_primmentes`, `tetel_2c_diszjunkt`) (Theorem 2 (b) and (c)) ¹
+- `WythoffSzektor`: different rows have different limiting directions (`tetel_1`, Theorem 1); every open angular sector contains infinitely many prime-free primitive rows and infinitely many rows with a prime (`tetel_3`, Theorem 3) ¹
+- `LucasPrimKapu`: the index rule of the Lucas primes along the two branches of the invariant (`tetel_4`, Theorem 4) and the prime gate (`tetel_5_1`, `tetel_5_2`, `tetel_5_3`, Theorem 5) ¹
 - `WythoffPrimitivEgesz`: at most five consecutive Wythoff rows are primitive, and five occurs
 - `MinuszEgyGeneral`: starting from a single integer k, with addition and multiplication only, every integer is reached exactly when k = −1 (`csak_minusz_egy`)
 - `PrimLanc`: prime chains along the left-over numbers; the step determines the possible length, and there is no infinite chain of primes (Theorem 7)
 - `PrimLancEros`: every orbit starts at a unique pillar (Theorem 6); on every orbit every residue occurs infinitely often, there are prime-free runs of any length, and no finite set of primes covers an orbit (Theorem 8)
 - `PrimLancSuruseg`: the residue frequencies along an orbit never settle, modulo any M ≥ 2 (Theorem 9)
+
+¹ Written on 1–2 January 2027, after version 3 of the article, and not attached to its Zenodo record. Version 3 says that Theorem 2 (b) and (c) are not in Lean; with these files all nine theorems are.
 
 ### One difference, one open rule: the two-directional Fibonacci–Lucas sequence and the Molnár diagram, doi:10.5281/zenodo.25200521
 
